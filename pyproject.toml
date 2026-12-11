@@ -15,11 +15,12 @@ dependencies = [
 
 [project.optional-dependencies]
 train = [
-  "doclayout-yolo==0.0.4", "albumentations>=1.4.11,<2", "numpy>=1.26,<2",
-  "torch>=2.2,<2.6", "torchvision>=0.17,<0.21", "scikit-learn>=1.4,<1.7",
+  # torch 2.6 / numpy 2 OK: doclayout-yolo 0.0.4 loads with weights_only=False (shared docai env)
+  "doclayout-yolo==0.0.4", "albumentations>=1.4.11,<2", "numpy>=1.26,<3",
+  "torch>=2.2,<2.7", "torchvision>=0.17,<0.22", "scikit-learn>=1.4,<2",
   "wandb>=0.31,<0.32",
 ]
-dev = ["pytest>=8,<10", "ruff>=0.11,<1", "scikit-learn>=1.4,<1.7"]
+dev = ["pytest>=8,<10", "ruff>=0.11,<1", "scikit-learn>=1.4,<2"]
 
 [project.scripts]
 indicdlp = "indicdlp.cli:entrypoint"

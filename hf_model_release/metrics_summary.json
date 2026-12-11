@@ -1,0 +1,72 @@
+{
+  "run": {
+    "wandb_id": "4gqvs90f",
+    "wandb_entity": "New_103",
+    "wandb_project": "indicdlp-doclayout",
+    "wandb_url": "https://forge.coreweave.com/wandb/New_103/indicdlp-doclayout/runs/4gqvs90f"
+  },
+  "dataset": {
+    "id": "ai4bharat/indicdlp",
+    "revision": "7f23f6d8569dd6336534dd9700259b9843ecab5e",
+    "selected_document_groups": [
+      "acts-and-rules",
+      "brochures",
+      "forms",
+      "newspapers",
+      "manuals",
+      "notices",
+      "novels",
+      "syllabi"
+    ],
+    "test_metrics_in_export": false
+  },
+  "training": {
+    "architecture": "YOLOv10m DocLayout",
+    "configured_epochs": 150,
+    "logged_epochs": 23,
+    "best_epoch_by_validation_fitness": 16,
+    "last_logged_epoch": 23,
+    "image_size": 1280,
+    "batch_size": 4,
+    "optimizer": "AdamW",
+    "initial_learning_rate": 0.0002,
+    "amp": false,
+    "seed": 42
+  },
+  "validation": {
+    "best_checkpoint": {
+      "precision(B)": 0.6613913081300816,
+      "recall(B)": 0.5914977454904741,
+      "mAP50(B)": 0.6169774006433721,
+      "mAP75(B)": 0.47212138119281694,
+      "mAP50-95(B)": 0.42189775003584123,
+      "macro_F1(B)": 0.5876887733192109,
+      "fitness": 0.4414057150965943
+    },
+    "last_logged_epoch": {
+      "precision(B)": 0.6792212891563969,
+      "recall(B)": 0.6012524677296898,
+      "mAP50(B)": 0.6268387855186311,
+      "mAP75(B)": 0.471925689959139,
+      "mAP50-95(B)": 0.4142318185365753,
+      "macro_F1(B)": 0.6013645805593616,
+      "fitness": 0.43549251523478094
+    },
+    "pretrained_zero_shot_baseline": {
+      "status": "not_evaluated",
+      "metrics": null
+    },
+    "latest_epoch_target_boxes": 120846,
+    "class_count": 42
+  },
+  "checkpoint": {
+    "filename": "best.pt",
+    "bytes": 236375830,
+    "sha256": "f0cdfbc2da40cbbb2e014f130c23a6c7f58c1bee7fd042b93086d755fe2c8480"
+  },
+  "notes": [
+    "Metrics are validation results, not held-out test results.",
+    "The local artifact export contains fewer epochs than the configured maximum; do not infer a test score from it.",
+    "The checkpoint is kept outside the metrics export directory and is uploaded separately as best.pt."
+  ]
+}

@@ -13,3 +13,8 @@ reports/
 build/
 dist/
 *.egg-info/
+bash.exe.stackdump
+images/
+ckpts/
+epoch_metrics/
+*.csv
