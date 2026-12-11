@@ -2,9 +2,9 @@
 
 # IndicDLP DocLayout-YOLO
 
-[![Hugging Face model card](https://img.shields.io/badge/Hugging%20Face-model%20card-yellow?logo=huggingface)](https://huggingface.co/Ramkan7/indicdlp-doclayout-yolo/tree/main)
+[![Hugging Face model card](https://img.shields.io/badge/Hugging%20Face-model%20card-yellow?logo=huggingface)](https://huggingface.co/Ramkan7/indicdlp-doclayout-yolo)
 
-[Hugging Face model card](https://huggingface.co/Ramkan7/indicdlp-doclayout-yolo/tree/main) | [Results](#results-in-the-saved-run) | [Training approach](#training-approach) | [Training setup](#training-setup-and-recorded-recipe)
+[Hugging Face model card](https://huggingface.co/Ramkan7/indicdlp-doclayout-yolo) | [Results](#results-in-the-saved-run) | [Training approach](#training-approach) | [Training setup](#training-setup-and-recorded-recipe)
 
 </div>
  
