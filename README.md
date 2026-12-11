@@ -1,5 +1,13 @@
+<div align="center">
+
 # IndicDLP DocLayout-YOLO
 
+[![Hugging Face model card](https://img.shields.io/badge/Hugging%20Face-model%20card-yellow?logo=huggingface)](https://huggingface.co/Ramkan7/indicdlp-doclayout-yolo/tree/main)
+
+[Hugging Face model card](https://huggingface.co/Ramkan7/indicdlp-doclayout-yolo/tree/main) | [Results](#results-in-the-saved-run) | [Training approach](#training-approach) | [Training setup](#training-setup-and-recorded-recipe)
+
+</div>
+ 
 This repo fine-tunes DocLayout-YOLO to find page regions in a selected subset of IndicDLP. It keeps documents from eight groups: acts and rules, brochures, forms, newspapers, manuals, notices, novels, and syllabi.
 
 The model predicts layout boxes and one of IndicDLP's 42 layout labels. IndicDLP has no separate FIR category, so this is not an FIR classifier or text-recognition model. It may be useful as a layout starting point for similar forms, but FIR-specific quality needs a separately labelled FIR evaluation set.
